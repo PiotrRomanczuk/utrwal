@@ -1,14 +1,16 @@
 #!/usr/bin/env bash
 # Deploy the latest main on uwh: pull, install, migrate, build, restart, smoke-check.
-# Usage (from the Mac): ssh uwh '~/code/lesson-notes/ops/uwh/deploy.sh'
+# Usage (from the Mac): ssh elite '~/code/utrwal/ops/uwh/deploy.sh'
 set -euo pipefail
 
-APP_DIR="$HOME/code/lesson-notes"
+APP_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 ENV_FILE="$HOME/.config/lesson-notes/app.env"
 PORT=64431
 
 cd "$APP_DIR"
 git pull --ff-only
+# Private teaching material: a separate repository checked out in content/ (gitignored here).
+if [ -d content/.git ]; then git -C content pull --ff-only; fi
 npm ci --no-audit --no-fund
 set -a; . "$ENV_FILE"; set +a
 npx drizzle-kit migrate

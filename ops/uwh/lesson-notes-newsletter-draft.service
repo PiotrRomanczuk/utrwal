@@ -3,7 +3,7 @@ Description=Lesson Notes: draft this week's "Ściąga tygodnia" newsletter for t
 
 [Service]
 Type=oneshot
-WorkingDirectory=%h/code/lesson-notes
+WorkingDirectory=%h/code/utrwal
 # DATABASE_URL, OLLAMA_HOST, OLLAMA_MODEL
 EnvironmentFile=%h/.config/lesson-notes/app.env
 # Does nothing when the week already has an issue; without Ollama the draft gets the pool's short explanation.

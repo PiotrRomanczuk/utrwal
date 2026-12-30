@@ -4,7 +4,7 @@ After=network-online.target
 Wants=network-online.target
 
 [Service]
-WorkingDirectory=%h/code/lesson-notes
+WorkingDirectory=%h/code/utrwal
 # DATABASE_URL, SESSION_SECRET, TEACHER_PASSWORD (mode 600, outside the repo)
 EnvironmentFile=%h/.config/lesson-notes/app.env
 Environment=NODE_ENV=production

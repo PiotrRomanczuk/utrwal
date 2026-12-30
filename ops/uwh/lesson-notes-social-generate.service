@@ -3,7 +3,7 @@ Description=Lesson Notes: expire week-old drafts, then draft 3 social posts with
 
 [Service]
 Type=oneshot
-WorkingDirectory=%h/code/lesson-notes
+WorkingDirectory=%h/code/utrwal
 # DATABASE_URL, OLLAMA_HOST, OLLAMA_MODEL, SOCIAL_STATE_DIR
 EnvironmentFile=%h/.config/lesson-notes/app.env
 # Drafts not approved within 7 days move to "Odrzucone", so stale ones never block the daily batch.
