@@ -1,0 +1,16 @@
+[Unit]
+Description=Lesson Notes (Next.js) on 127.0.0.1:64431
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=%h/code/lesson-notes
+# DATABASE_URL, SESSION_SECRET, TEACHER_PASSWORD (mode 600, outside the repo)
+EnvironmentFile=%h/.config/lesson-notes/app.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node node_modules/next/dist/bin/next start -H 127.0.0.1 -p 64431
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

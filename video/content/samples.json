@@ -1,0 +1,65 @@
+{
+  "wrongRight": [
+    {
+      "id": "wr-depend",
+      "topic": "Przykład",
+      "wrong": "It depends from you.",
+      "right": "It depends on you.",
+      "why": "Depend łączy się z on."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-monday",
+      "topic": "Przykład · Quiz",
+      "question": "Spotkanie jest w poniedziałek.",
+      "options": [
+        "The meeting is in Monday.",
+        "The meeting is on Monday.",
+        "The meeting is at Monday."
+      ],
+      "correct": 1,
+      "cta": "Dni tygodnia zawsze z on."
+    }
+  ],
+  "word": [
+    {
+      "id": "w-reliable",
+      "topic": "Słowo dnia · B1",
+      "word": "reliable",
+      "ipa": "/rɪˈlaɪəbl/",
+      "meaning": "niezawodny",
+      "example": "This old car is still reliable."
+    }
+  ],
+  "threeWords": [
+    {
+      "id": "t-example",
+      "topic": "3 słowa · przykład",
+      "words": [
+        {
+          "word": "border",
+          "meaning": "granica"
+        },
+        {
+          "word": "journey",
+          "meaning": "podróż"
+        },
+        {
+          "word": "luggage",
+          "meaning": "bagaż"
+        }
+      ],
+      "cta": "Ile z nich znasz?"
+    }
+  ],
+  "countdown": [
+    {
+      "id": "c-example",
+      "topic": "Przykład",
+      "days": 100,
+      "caption": "dni do egzaminu",
+      "task": "Dziś: 10 minut powtórki"
+    }
+  ]
+}

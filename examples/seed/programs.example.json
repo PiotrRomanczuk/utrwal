@@ -1,0 +1,44 @@
+{
+  "students": [
+    {
+      "firstName": "Zosia",
+      "lessonWeekday": 3,
+      "lessonTime": "17:00",
+      "profile": {
+        "interests": ["konie", "rysowanie", "seriale animowane"],
+        "recurringErrors": ["brak -s w 3. osobie (she like)", "did + forma przeszła (did went)"],
+        "goals": "egzamin ósmoklasisty, pewność w mówieniu",
+        "notes": "Fikcyjna uczennica konta pokazowego; prawdziwe programy trzymaj poza repo."
+      },
+      "steps": [
+        {
+          "position": 1,
+          "title": "Moja rodzina i zwierzęta",
+          "grammar": "Present Simple: he/she + -s, pytania z does",
+          "theme": "rodzina, zwierzęta domowe",
+          "output": "Opowiada w 6 zdaniach o rodzinie i zwierzaku",
+          "notes": "",
+          "isDone": true
+        },
+        {
+          "position": 2,
+          "title": "Weekend w stajni",
+          "grammar": "Past Simple: regularne i 10 nieregularnych",
+          "theme": "czas wolny",
+          "output": "Opowiada o weekendzie, pytania z did",
+          "notes": "Wykorzystać błąd „did went” z lekcji 1.",
+          "isDone": false
+        },
+        {
+          "position": 3,
+          "title": "Plany na ferie",
+          "grammar": "going to vs will",
+          "theme": "podróże",
+          "output": "Krótki e-mail do kolegi z zagranicy (format jak na egzaminie ósmoklasisty)",
+          "notes": "",
+          "isDone": false
+        }
+      ]
+    }
+  ]
+}

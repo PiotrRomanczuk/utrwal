@@ -1,0 +1,11 @@
+[Unit]
+Description=Lesson Notes: draft this week's "Ściąga tygodnia" newsletter for the teacher to edit and approve
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/code/lesson-notes
+# DATABASE_URL, OLLAMA_HOST, OLLAMA_MODEL
+EnvironmentFile=%h/.config/lesson-notes/app.env
+# Does nothing when the week already has an issue; without Ollama the draft gets the pool's short explanation.
+ExecStart=/usr/bin/env npm run -s newsletter:draft
+TimeoutStartSec=15min

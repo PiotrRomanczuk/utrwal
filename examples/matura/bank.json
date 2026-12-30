@@ -1,0 +1,83 @@
+[
+  {
+    "sheet": "2020-01",
+    "task": "9",
+    "number": "9.1",
+    "unitId": "G4",
+    "format": "transform",
+    "nationalPct": 60,
+    "wordLimit": 5,
+    "sourceSentence": "The phone rang while they were cleaning the room.",
+    "keyword": "BEING",
+    "stem": "The phone rang while the room ___.",
+    "accepted": [
+      "was being cleaned"
+    ],
+    "rule": "Strona bierna w past continuous: was/were + being + III forma",
+    "rejected": []
+  },
+  {
+    "sheet": "2020-01",
+    "task": "9",
+    "number": "9.2",
+    "unitId": "G2",
+    "format": "transform",
+    "nationalPct": 30,
+    "wordLimit": 5,
+    "sourceSentence": "I’d prefer you to call me before lunch.",
+    "keyword": "RATHER",
+    "stem": "I’d ___ me before lunch.",
+    "accepted": [
+      "rather you called",
+      "rather that you called",
+      "rather you call"
+    ],
+    "rule": "would rather + inna osoba + czas przeszły",
+    "rejected": [
+      {
+        "answer": "rather you to call",
+        "reason": "Po would rather nie ma to."
+      }
+    ]
+  },
+  {
+    "sheet": "2020-01",
+    "task": "9",
+    "number": "9.3",
+    "unitId": "G5",
+    "format": "transform",
+    "nationalPct": 40,
+    "wordLimit": 5,
+    "sourceSentence": "“You broke my window,” she said to Mark.",
+    "keyword": "ACCUSED",
+    "stem": "She ___ her window.",
+    "accepted": [
+      "accused Mark of breaking",
+      "accused him of breaking"
+    ],
+    "rule": "accuse somebody of + -ing",
+    "rejected": []
+  },
+  {
+    "sheet": "2020-01",
+    "task": "9",
+    "number": "9.4",
+    "unitId": "G1",
+    "format": "transform",
+    "nationalPct": 50,
+    "wordLimit": 5,
+    "sourceSentence": "I’m sure I dropped my keys in the park.",
+    "keyword": "MUST",
+    "stem": "I ___ my keys in the park.",
+    "accepted": [
+      "must have dropped"
+    ],
+    "rule": "must have + III forma: na pewno tak było",
+    "rejected": [
+      {
+        "answer": "must had dropped",
+        "reason": "Po must stoi have, nigdy had."
+      }
+    ]
+  }
+]

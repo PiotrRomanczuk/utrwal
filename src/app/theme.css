@@ -1,0 +1,78 @@
+/*
+ * Every colour of the app, light first, dark below. Change a value here and the whole app follows.
+ * To recolour the app change --accent in both blocks; its soft tint, the focus ring, the chart and the glass follow.
+ * --accent-ink is the text on an accent button: keep it readable on the new accent.
+ * The page colour is repeated in src/lib/theme-color.ts for the browser bar; a test keeps the two equal.
+ * Not covered: newsletter mails (features/newsletter/email) and social slides (features/social), which have their own palettes.
+ */
+:root {
+  --bg: #eef0f3;
+  --surface: #ffffff;
+  --sunken: #f5f6f8;
+  --ink: #15171c;
+  --ink-2: #555b66;
+  --line: #dadde3;
+  --line-strong: #8a919d;
+  --accent: #2a3fd6;
+  --accent-ink: #ffffff;
+  --accent-soft: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  --hl: #eef35c;
+  --hl-ink: #15171c;
+  --ok: #1b7340;
+  --ok-soft: #dff2e6;
+  --bad: #b3261e;
+  --bad-soft: #fbe6e4;
+  --rev: #935000;
+  --rev-soft: #fceed7;
+  --focus: var(--accent);
+  --margin: #e7a3a3;
+
+  /* Progress chart. Follows the accent unless you give it its own colours here. */
+  --chart-good: var(--accent);
+  --chart-review: color-mix(in oklab, var(--accent) 30%, transparent);
+  --chart-average: var(--ink-2);
+
+  /* Glass cards: the surface, its bright edge, the sliding thumb and the three glows behind it. */
+  --glass: color-mix(in oklab, var(--surface) 62%, transparent);
+  --glass-edge: rgb(255 255 255 / 0.55);
+  --glass-shine: rgb(255 255 255 / 0.7);
+  --glass-shadow: color-mix(in oklab, var(--accent) 35%, transparent);
+  --glass-thumb: color-mix(in oklab, var(--surface) 85%, transparent);
+  --glass-thumb-shadow: rgb(0 0 0 / 0.14);
+  --glow-1: color-mix(in oklab, var(--accent) 60%, transparent);
+  --glow-2: rgb(53 201 232 / 0.5);
+  --glow-3: rgb(180 108 240 / 0.45);
+  --glow-strength: 1;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101217;
+    --surface: #191c23;
+    --sunken: #14171d;
+    --ink: #eceef2;
+    --ink-2: #a3a9b5;
+    --line: #2b3039;
+    --line-strong: #6b7382;
+    --accent: #8c9bff;
+    --accent-ink: #0d1233;
+    --accent-soft: color-mix(in srgb, var(--accent) 18%, var(--surface));
+    --hl: #d8df45;
+    --hl-ink: #15171c;
+    --ok: #5fcb8c;
+    --ok-soft: #163826;
+    --bad: #ff8b80;
+    --bad-soft: #431a19;
+    --rev: #f0b35e;
+    --rev-soft: #3d2b12;
+    --focus: color-mix(in srgb, var(--accent) 75%, white);
+    --margin: #6e3838;
+    --chart-review: color-mix(in oklab, var(--accent) 45%, transparent);
+    --glass-edge: rgb(255 255 255 / 0.14);
+    --glass-shine: rgb(255 255 255 / 0.18);
+    --glass-shadow: rgb(0 0 0 / 0.7);
+    --glass-thumb: rgb(255 255 255 / 0.18);
+    --glow-strength: 0.55;
+    color-scheme: dark;
+  }
+}

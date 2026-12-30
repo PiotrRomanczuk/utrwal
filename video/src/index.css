@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* Brand tokens mirror src/features/social/slide-tokens.ts (Claude Design "Lesson Notes – system postów social"). */
+@theme {
+  --color-paper: #eef0f3;
+  --color-ink: #15171c;
+  --color-ink-2: #555b66;
+  --color-line: #dadde3;
+  --color-accent: #2a3fd6;
+  --color-on-accent: #ffffff;
+  --color-hl: #eef35c;
+  --color-ok: #1b7340;
+  --color-ok-soft: #dff2e6;
+  --color-bad: #b3261e;
+  --color-bad-soft: #fbe6e4;
+  --color-margin: #e7a3a3;
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-sans: "IBM Plex Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+/* Dark theme: the same token names, set on the composition root. */
+.theme-dark {
+  --color-paper: #101217;
+  --color-ink: #eceef2;
+  --color-ink-2: #a3a9b6;
+  --color-line: #2a2f3a;
+  --color-accent: #8c9bff;
+  --color-on-accent: #101217;
+  --color-hl: #d8df45;
+  --color-ok: #5fcb8c;
+  --color-ok-soft: #163826;
+  --color-bad: #ff8b80;
+  --color-bad-soft: #431a19;
+  --color-margin: #6b3a40;
+}

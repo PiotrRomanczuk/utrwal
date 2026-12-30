@@ -1,0 +1,1 @@
+ALTER TABLE "attempts" ADD COLUMN "used_hint" boolean DEFAULT false NOT NULL;

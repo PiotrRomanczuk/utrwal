@@ -1,0 +1,50 @@
+{
+  "lessonDate": "2026-09-16",
+  "title": "Wakacje i podróże: słownictwo",
+  "notesMd": "## Co zrobiliśmy\nRozmawialiśmy o Twoich wakacjach nad morzem i czytaliśmy krótki tekst o podróży pociągiem przez Europę.\n\n- Opowiadanie o przeszłości: **I went**, **I saw**, **we stayed** (past simple).\n- Nowe słówka z tekstu poniżej. Najtrudniejsze: *luggage* i *journey*.\n\n### Trip, journey czy travel?\n- **trip** – krótki wyjazd, wycieczka: *a school trip*\n- **journey** – sama droga z punktu A do B: *a long train journey*\n- **travel** – podróżowanie ogólnie: *I love travel*\n\nWyrażenie dnia: ==off the beaten track==, czyli z dala od turystycznych tras.",
+  "corrections": [
+    "Mówimy **I went** to the seaside, nie ~~I goed~~.",
+    "*Luggage* jest niepoliczalne: **my luggage is heavy**, nie ~~my luggages are~~.",
+    "**We stayed in** a hotel, nie ~~we lived in a hotel~~ (na kilka dni = stay)."
+  ],
+  "teacherNotesMd": "",
+  "items": [
+    { "kind": "word", "en": "luggage", "pl": "bagaż", "example": "Don't forget your luggage!", "ipa": "/ˈlʌɡɪdʒ/" },
+    { "kind": "word", "en": "journey", "pl": "podróż (droga)", "example": "The journey took six hours." },
+    { "kind": "word", "en": "trip", "pl": "wycieczka, wyjazd" },
+    { "kind": "word", "en": "seaside", "pl": "wybrzeże, nad morzem" },
+    { "kind": "word", "en": "sunburn", "pl": "oparzenie słoneczne" },
+    { "kind": "word", "en": "souvenir", "pl": "pamiątka" },
+    { "kind": "word", "en": "platform", "pl": "peron" },
+    { "kind": "word", "en": "delay", "pl": "opóźnienie" },
+    { "kind": "word", "en": "book a room", "pl": "zarezerwować pokój" },
+    { "kind": "word", "en": "sightseeing", "pl": "zwiedzanie" },
+    { "kind": "idiom", "en": "off the beaten track", "pl": "z dala od utartych szlaków" }
+  ],
+  "exercises": [
+    { "type": "gap", "prompt": "Our train was late because of a two-hour ___.", "answers": ["delay"], "explanation": "Delay = opóźnienie." },
+    { "type": "gap", "prompt": "I bought a small ___ for my grandma in Gdańsk.", "answers": ["souvenir"], "explanation": "Souvenir = pamiątka." },
+    { "type": "fix", "prompt": "Last summer I goed to the seaside.", "answers": ["Last summer I went to the seaside."], "explanation": "go – went – gone." },
+    { "type": "fix", "prompt": "My luggages are very heavy.", "answers": ["My luggage is very heavy."], "explanation": "Luggage jest niepoliczalne." },
+    { "type": "sort", "context": "Countable or uncountable?", "options": ["Countable", "Uncountable"], "prompt": "suitcase", "answers": ["Countable"], "explanation": "Mówimy: a suitcase, two suitcases." },
+    { "type": "sort", "context": "Countable or uncountable?", "options": ["Countable", "Uncountable"], "prompt": "luggage", "answers": ["Uncountable"], "explanation": "Mówimy: some luggage, a piece of luggage." },
+    { "type": "sort", "context": "Countable or uncountable?", "options": ["Countable", "Uncountable"], "prompt": "ticket", "answers": ["Countable"], "explanation": "" },
+    { "type": "sort", "context": "Countable or uncountable?", "options": ["Countable", "Uncountable"], "prompt": "information", "answers": ["Uncountable"], "explanation": "Nigdy „informations”." },
+    { "type": "sort", "context": "Countable or uncountable?", "options": ["Countable", "Uncountable"], "prompt": "souvenir", "answers": ["Countable"], "explanation": "" },
+    { "type": "sort", "context": "Countable or uncountable?", "options": ["Countable", "Uncountable"], "prompt": "money", "answers": ["Uncountable"], "explanation": "Liczymy banknoty i monety, nie „moneys”." },
+    { "type": "sort", "context": "Countable or uncountable?", "options": ["Countable", "Uncountable"], "prompt": "passport", "answers": ["Countable"], "explanation": "" },
+    { "type": "sort", "context": "Countable or uncountable?", "options": ["Countable", "Uncountable"], "prompt": "advice", "answers": ["Uncountable"], "explanation": "Jedna rada to a piece of advice." },
+    { "type": "sort", "context": "Where do you hear these words?", "options": ["At the airport", "At the station", "At the hotel", "At the beach"], "prompt": "boarding pass", "answers": ["At the airport"], "explanation": "Karta pokładowa." },
+    { "type": "sort", "context": "Where do you hear these words?", "options": ["At the airport", "At the station", "At the hotel", "At the beach"], "prompt": "gate", "answers": ["At the airport"], "explanation": "Wyjście do samolotu." },
+    { "type": "sort", "context": "Where do you hear these words?", "options": ["At the airport", "At the station", "At the hotel", "At the beach"], "prompt": "platform", "answers": ["At the station"], "explanation": "Peron." },
+    { "type": "sort", "context": "Where do you hear these words?", "options": ["At the airport", "At the station", "At the hotel", "At the beach"], "prompt": "carriage", "answers": ["At the station"], "explanation": "Wagon." },
+    { "type": "sort", "context": "Where do you hear these words?", "options": ["At the airport", "At the station", "At the hotel", "At the beach"], "prompt": "reception", "answers": ["At the hotel"], "explanation": "" },
+    { "type": "sort", "context": "Where do you hear these words?", "options": ["At the airport", "At the station", "At the hotel", "At the beach"], "prompt": "room key", "answers": ["At the hotel"], "explanation": "" },
+    { "type": "sort", "context": "Where do you hear these words?", "options": ["At the airport", "At the station", "At the hotel", "At the beach"], "prompt": "sunscreen", "answers": ["At the beach"], "explanation": "Krem z filtrem." },
+    { "type": "sort", "context": "Where do you hear these words?", "options": ["At the airport", "At the station", "At the hotel", "At the beach"], "prompt": "lifeguard", "answers": ["At the beach"], "explanation": "Ratownik." },
+    { "type": "order", "prompt": "At the airport", "answers": ["Arrive at the airport", "Check in your luggage", "Go through security", "Wait at the gate", "Board the plane"], "explanation": "Bagaż oddaje się przed kontrolą bezpieczeństwa." },
+    { "type": "order", "prompt": "Booking a hotel room", "answers": ["Compare a few hotels", "Choose your dates", "Enter your details", "Pay the deposit", "Get a confirmation email"], "explanation": "Potwierdzenie przychodzi dopiero po wpłacie." },
+    { "type": "order", "prompt": "Tom's holiday story", "answers": ["Last summer Tom went to the seaside.", "On the first day he stayed in the sun too long.", "In the evening his back was red.", "The next morning he bought some sunscreen."], "explanation": "Zwróć uwagę na: last summer → on the first day → in the evening → the next morning." }
+  ],
+  "tasks": []
+}

@@ -1,0 +1,9 @@
+[Unit]
+Description=Daily 06:00: expire stale drafts and top up the Lesson Notes social queue with the local LLM
+
+[Timer]
+OnCalendar=*-*-* 06:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

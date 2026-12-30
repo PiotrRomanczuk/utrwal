@@ -1,0 +1,176 @@
+{
+  "lessonDate": "2026-09-23",
+  "title": "Present perfect czy past simple?",
+  "notesMd": "## Co zrobiliśmy\nPowtórka przed kartkówką: kiedy **present perfect**, a kiedy **past simple**.\n\n### Reguła w jednym zdaniu\nJeśli mówisz **kiedy** coś się stało (*yesterday, last week, in 2020*), używasz past simple. Jeśli liczy się **efekt teraz** albo doświadczenie w życiu (*ever, never, already, yet, just*), używasz present perfect.\n\n- *I **have lost** my keys.* – nadal ich nie mam.\n- *I **lost** my keys yesterday.* – mówię, kiedy.\n- *Have you **ever** been to London?* – pytanie o doświadczenie.\n\n### Słowa-sygnały\n==already== i ==just== stoją przed czasownikiem, ==yet== na końcu zdania: *Have you finished **yet**?*",
+  "corrections": [
+    "**I have never been** to Spain, nie ~~I was never in Spain~~ (doświadczenie życiowe).",
+    "**I saw** that film last week, nie ~~I have seen it last week~~ – jest „kiedy”, więc past simple.",
+    "*Been* czytamy **/biːn/**, jak *bean*."
+  ],
+  "teacherNotesMd": "",
+  "items": [
+    {
+      "kind": "word",
+      "en": "already",
+      "pl": "już",
+      "example": "I have already done my homework."
+    },
+    {
+      "kind": "word",
+      "en": "yet",
+      "pl": "jeszcze / już (w pytaniach)",
+      "example": "Have you eaten yet?"
+    },
+    {
+      "kind": "word",
+      "en": "just",
+      "pl": "właśnie",
+      "example": "She has just arrived."
+    },
+    {
+      "kind": "word",
+      "en": "ever",
+      "pl": "kiedykolwiek"
+    },
+    {
+      "kind": "word",
+      "en": "never",
+      "pl": "nigdy"
+    },
+    {
+      "kind": "word",
+      "en": "experience",
+      "pl": "doświadczenie"
+    },
+    {
+      "kind": "word",
+      "en": "achieve",
+      "pl": "osiągnąć"
+    },
+    {
+      "kind": "word",
+      "en": "recently",
+      "pl": "ostatnio"
+    },
+    {
+      "kind": "idiom",
+      "en": "once in a blue moon",
+      "pl": "raz na ruski rok"
+    },
+    {
+      "kind": "irregular_verb",
+      "en": "see",
+      "pl": "widzieć",
+      "past": "saw",
+      "pastParticiple": "seen"
+    },
+    {
+      "kind": "irregular_verb",
+      "en": "write",
+      "pl": "pisać",
+      "past": "wrote",
+      "pastParticiple": "written"
+    },
+    {
+      "kind": "irregular_verb",
+      "en": "eat",
+      "pl": "jeść",
+      "past": "ate",
+      "pastParticiple": "eaten"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "gap",
+      "prompt": "I have ___ finished my homework – it took five minutes!",
+      "answers": [
+        "just",
+        "already"
+      ],
+      "explanation": "Just / already stoją przed czasownikiem."
+    },
+    {
+      "type": "gap",
+      "prompt": "Have you ___ been to London?",
+      "answers": [
+        "ever"
+      ],
+      "explanation": "Ever = kiedykolwiek, pytanie o doświadczenie."
+    },
+    {
+      "type": "fix",
+      "prompt": "I have seen this film last week.",
+      "answers": [
+        "I saw this film last week."
+      ],
+      "explanation": "„Last week” mówi kiedy, więc past simple."
+    },
+    {
+      "type": "fix",
+      "prompt": "She didn't finish her project yet.",
+      "answers": [
+        "She hasn't finished her project yet."
+      ],
+      "explanation": "Yet łączymy z present perfect."
+    },
+    {
+      "type": "gap",
+      "prompt": "This is my first visit to London. NEVER → I have ___ London before.",
+      "answers": [
+        "never been to",
+        "never visited"
+      ],
+      "explanation": "Pierwszy raz = nigdy wcześniej: have never + III forma (been to / visited)."
+    },
+    {
+      "type": "gap",
+      "prompt": "The last time I saw her was in May. SINCE → I haven't ___ May.",
+      "answers": [
+        "seen her since"
+      ],
+      "explanation": "Ostatni raz w maju = nie widziałam jej od maja: haven't seen + since + punkt w czasie."
+    },
+    {
+      "type": "gap",
+      "prompt": "I started learning English five years ago. FOR → I have ___ five years.",
+      "answers": [
+        "learnt English for",
+        "learned English for",
+        "been learning English for"
+      ],
+      "explanation": "Od pięciu lat: Present Perfect + for + okres czasu."
+    },
+    {
+      "type": "tfni",
+      "context": "Maya is thirteen and she has lived in Gdańsk all her life. She has visited London twice, but she has never been to Scotland. This year she has already read four books in English. Her favourite one is about a girl who travels around the world on a bike.",
+      "prompt": "Maya has never been to London.",
+      "answers": [
+        "F"
+      ],
+      "explanation": "W tekście: „She has visited London twice”."
+    },
+    {
+      "type": "tfni",
+      "context": "Maya is thirteen and she has lived in Gdańsk all her life. She has visited London twice, but she has never been to Scotland. This year she has already read four books in English. Her favourite one is about a girl who travels around the world on a bike.",
+      "prompt": "Maya has always lived in the same city.",
+      "answers": [
+        "T"
+      ],
+      "explanation": "W tekście: „she has lived in Gdańsk all her life”."
+    },
+    {
+      "type": "tfni",
+      "context": "Maya is thirteen and she has lived in Gdańsk all her life. She has visited London twice, but she has never been to Scotland. This year she has already read four books in English. Her favourite one is about a girl who travels around the world on a bike.",
+      "prompt": "Maya's favourite book was a present from her teacher.",
+      "answers": [
+        "NI"
+      ],
+      "explanation": "W tekście nie ma informacji, skąd Maya ma tę książkę."
+    }
+  ],
+  "tasks": [
+    "Napisz 5 zdań o tym, czego jeszcze nigdy nie robiłaś (I have never…).",
+    "Zagraj dwa razy w „Luki i poprawianie błędów” z tej lekcji.",
+    "Powtórz czasowniki nieregularne: see, write, eat."
+  ]
+}

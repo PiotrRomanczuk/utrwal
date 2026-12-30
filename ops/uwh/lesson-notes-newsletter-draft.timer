@@ -1,0 +1,9 @@
+[Unit]
+Description=Thursday 07:00 (after the 06:00 social batch frees the GPU): draft the weekly newsletter
+
+[Timer]
+OnCalendar=Thu *-*-* 07:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

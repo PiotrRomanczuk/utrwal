@@ -1,0 +1,14 @@
+[Unit]
+Description=Lesson Notes: expire week-old drafts, then draft 3 social posts with the local LLM while fewer than 21 wait
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/code/lesson-notes
+# DATABASE_URL, OLLAMA_HOST, OLLAMA_MODEL, SOCIAL_STATE_DIR
+EnvironmentFile=%h/.config/lesson-notes/app.env
+# Drafts not approved within 7 days move to "Odrzucone", so stale ones never block the daily batch.
+ExecStartPre=/usr/bin/env npm run -s social:expire -- --days 7
+# 21 = a week of daily batches: without reviews the queue settles at expiry pace and generation never stops.
+ExecStart=/usr/bin/env npm run -s social:generate -- --import --min-queue 21 --count 3
+# One post takes 1-3 minutes on the RX 7700 XT; three posts with retries stay well under this.
+TimeoutStartSec=30min

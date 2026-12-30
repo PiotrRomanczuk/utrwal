@@ -1,0 +1,11 @@
+[Unit]
+Description=Lesson Notes: start approved newsletter issues at their time and mail the recipients in batches
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/code/lesson-notes
+# DATABASE_URL, EMAIL_TRANSPORT=resend, RESEND_API_KEY, EMAIL_FROM, SITE_URL
+EnvironmentFile=%h/.config/lesson-notes/app.env
+# Resumable: a stopped run (or the provider's daily quota) is picked up by the next one.
+ExecStart=/usr/bin/env npm run -s newsletter:send
+TimeoutStartSec=30min

@@ -1,0 +1,23 @@
+{
+  "note": "Example entries; the real pool lives in the private content directory.",
+  "items": [
+    {
+      "key": "information",
+      "wrong": "I need an information.",
+      "right": "I need some information.",
+      "why": "Information jest niepoliczalne: some information albo a piece of information."
+    },
+    {
+      "key": "depend",
+      "wrong": "It depends from the weather.",
+      "right": "It depends on the weather.",
+      "why": "Po polsku „zależy OD”, po angielsku depend ON."
+    },
+    {
+      "key": "listen",
+      "wrong": "I listen music every day.",
+      "right": "I listen to music every day.",
+      "why": "Listen zawsze łączy się z to, gdy mówimy, czego słuchamy."
+    }
+  ]
+}

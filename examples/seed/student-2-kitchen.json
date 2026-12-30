@@ -1,0 +1,120 @@
+{
+  "lessonDate": "2026-09-30",
+  "title": "W kuchni: przepisy i idiomy",
+  "notesMd": "## Co zrobiliśmy\nCzytaliśmy przepis na naleśniki i zapisaliśmy słowa z kuchni.\n\nIdiom: ==a piece of cake== znaczy „bułka z masłem”.",
+  "corrections": [
+    "Mówimy **some flour**, nie ~~a flour~~."
+  ],
+  "teacherNotesMd": "Przykładowa prywatna notatka nauczyciela.",
+  "items": [
+    {
+      "kind": "word",
+      "en": "flour",
+      "pl": "mąka"
+    },
+    {
+      "kind": "word",
+      "en": "pan",
+      "pl": "patelnia"
+    },
+    {
+      "kind": "word",
+      "en": "stir",
+      "pl": "mieszać"
+    },
+    {
+      "kind": "word",
+      "en": "boil",
+      "pl": "gotować"
+    },
+    {
+      "kind": "word",
+      "en": "slice",
+      "pl": "kroić"
+    },
+    {
+      "kind": "word",
+      "en": "spoon",
+      "pl": "łyżka"
+    },
+    {
+      "kind": "word",
+      "en": "bowl",
+      "pl": "miska"
+    },
+    {
+      "kind": "word",
+      "en": "oven",
+      "pl": "piekarnik"
+    },
+    {
+      "kind": "word",
+      "en": "recipe",
+      "pl": "przepis"
+    },
+    {
+      "kind": "word",
+      "en": "reliable",
+      "pl": "niezawodny",
+      "ipa": "/rɪˈlaɪəbl/"
+    },
+    {
+      "kind": "idiom",
+      "en": "a piece of cake",
+      "pl": "bułka z masłem",
+      "example": "The test was a piece of cake."
+    },
+    {
+      "kind": "idiom",
+      "en": "spill the beans",
+      "pl": "wygadać się",
+      "example": "Don't spill the beans about the party!"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "gap",
+      "prompt": "We ___ (make) pancakes yesterday.",
+      "answers": [
+        "made"
+      ],
+      "explanation": "Yesterday: past simple."
+    },
+    {
+      "type": "gap",
+      "prompt": "There isn't ___ milk in the fridge. (some / any)",
+      "answers": [
+        "any"
+      ],
+      "explanation": "W przeczeniach any."
+    },
+    {
+      "type": "gap",
+      "prompt": "How ___ sugar do we need?",
+      "answers": [
+        "much"
+      ],
+      "explanation": "Sugar jest niepoliczalne."
+    },
+    {
+      "type": "fix",
+      "prompt": "He cook dinner every day.",
+      "answers": [
+        "He cooks dinner every day."
+      ],
+      "explanation": "He, she, it: końcówka -s."
+    },
+    {
+      "type": "fix",
+      "prompt": "I didn't bought eggs.",
+      "answers": [
+        "I didn't buy eggs."
+      ],
+      "explanation": "Po didn't podstawowa forma."
+    }
+  ],
+  "tasks": [
+    "Naucz się słów z kuchni",
+    "Napisz przepis w pięciu zdaniach"
+  ]
+}
