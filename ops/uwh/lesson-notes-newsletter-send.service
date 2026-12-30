@@ -3,7 +3,7 @@ Description=Lesson Notes: start approved newsletter issues at their time and mai
 
 [Service]
 Type=oneshot
-WorkingDirectory=%h/code/lesson-notes
+WorkingDirectory=%h/code/utrwal
 # DATABASE_URL, EMAIL_TRANSPORT=resend, RESEND_API_KEY, EMAIL_FROM, SITE_URL
 EnvironmentFile=%h/.config/lesson-notes/app.env
 # Resumable: a stopped run (or the provider's daily quota) is picked up by the next one.

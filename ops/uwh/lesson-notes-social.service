@@ -3,6 +3,6 @@ Description=Lesson Notes: publish the next approved social post that is due
 
 [Service]
 Type=oneshot
-WorkingDirectory=%h/code/lesson-notes
+WorkingDirectory=%h/code/utrwal
 EnvironmentFile=%h/.config/lesson-notes/app.env
 ExecStart=/usr/bin/env npm run -s social:publish

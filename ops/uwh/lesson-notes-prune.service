@@ -3,7 +3,7 @@ Description=Lesson Notes: delete activity events older than 12 months and mailin
 
 [Service]
 Type=oneshot
-WorkingDirectory=%h/code/lesson-notes
+WorkingDirectory=%h/code/utrwal
 EnvironmentFile=%h/.config/lesson-notes/app.env
 ExecStartPre=/usr/bin/env npm run -s newsletter:expire
 ExecStart=/usr/bin/env npm run -s events:prune

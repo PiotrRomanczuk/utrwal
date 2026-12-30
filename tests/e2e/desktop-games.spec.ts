@@ -1,5 +1,6 @@
 import { execSync } from "node:child_process";
 import { expect, test } from "@playwright/test";
+import { expectHydrated } from "./hydrated";
 
 // Browser window on a 16-inch MacBook Pro.
 test.use({ viewport: { width: 1728, height: 990 } });
@@ -13,6 +14,7 @@ test("quiz on a laptop: played with the keyboard, everything fits, side panels f
   const history = page.getByRole("region", { name: "Przebieg rundy" });
   await expect(history).toContainText("Tu zbiorą się pytania");
   const next = page.getByRole("button", { name: "Dalej" });
+  await expectHydrated(page.getByRole("button", { name: /^A/ }));
 
   for (const key of ["a", "2"]) {
     await page.keyboard.press(key);
@@ -25,7 +27,9 @@ test("quiz on a laptop: played with the keyboard, everything fits, side panels f
 
 test("flashcards on a laptop: space turns the card, an arrow rates it", async ({ page }) => {
   await page.goto("/u/demo/cwiczenia/fiszki");
-  await expect(page.getByRole("button", { name: "Odwróć kartę" })).toBeFocused();
+  const turn = page.getByRole("button", { name: "Odwróć kartę" });
+  await expect(turn).toBeFocused();
+  await expectHydrated(turn);
   await page.keyboard.press("Space");
   await expect(page.getByRole("button", { name: "Umiem", exact: true })).toBeVisible();
   await page.keyboard.press("ArrowLeft");
