@@ -1,17 +1,23 @@
 #!/usr/bin/env python3
 """Lexical CEFR check for generated lesson plans (markdown).
 
-Usage: python3 -I scripts/cefr-vocab-check.py <plan.md> [<plan.md> ...]
+Usage: python3 -I scripts/cefr-vocab-check.py [--level B1|B2] <plan.md> [<plan.md> ...]
 
-For each file:
-  * target vocabulary table ("### Słownictwo"): level of every entry, share of B1 band,
-    entries above B1;
+For each file (L = target level, default B1):
+  * target vocabulary table ("### Słownictwo"): level of every entry, share of the L band,
+    entries above L;
   * student-facing English text (everything after "## 4" up to "## 7"): token coverage
-    at or below B1, mean sentence length.
+    at or below L, mean sentence length.
+
+--level B2 shifts the same criteria one level up: "at most" = {A1, A2, B1, B2}, band = B2.
+DECISION TO CONFIRM: the thresholds were set for B1 only; for B2 the
+share thresholds are reused as for B1 and the mean sentence length is <= 22 (as SENTENCE_MAX
+in src/features/lessons/prepare/vocab-level.ts). Still uncalibrated.
 Reference: docs/reference/cefr-data (CEFR-J A1-B2 + Octanove C1/C2).
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import re
 import sys
@@ -20,8 +26,18 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "docs" / "reference" / "cefr-data"
 ORDER = {"A1": 1, "A2": 2, "B1": 3, "B2": 4, "C1": 5, "C2": 6}
-AT_MOST_B1 = {"A1", "A2", "B1"}
-THRESHOLDS = {"b1_band_min": 0.60, "above_b1_max": 0.20, "coverage_min": 0.95, "sentence_max": 18.0}
+LEVELS = ("B1", "B2")
+
+
+def band(level: str) -> set[str]:
+    """All levels at or below `level` (A1 up to and including it)."""
+    if level not in LEVELS:
+        raise ValueError(f"unsupported level {level!r}, expected one of {LEVELS}")
+    return {name for name, rank in ORDER.items() if rank <= ORDER[level]}
+
+
+THRESHOLDS = {"band_min": 0.60, "above_max": 0.20, "coverage_min": 0.95}
+SENTENCE_MAX = {"B1": 18.0, "B2": 22.0}  # same numbers as vocab-level.ts
 
 
 def load_levels() -> dict[str, str]:
@@ -130,7 +146,8 @@ def english_sentences(block: str, levels: dict[str, str]) -> list[list[str]]:
     return sentences
 
 
-def check(path: Path, levels: dict[str, str]) -> bool:
+def check(path: Path, levels: dict[str, str], level: str = "B1") -> bool:
+    at_most = band(level)
     text = path.read_text(encoding="utf-8")
     ok = True
     print(f"\n== {path}")
@@ -139,14 +156,14 @@ def check(path: Path, levels: dict[str, str]) -> bool:
     if entries:
         rated = [(e, level_of(e, levels) or level_of(e.split()[-1], levels) or ">B2?") for e in entries]
         counts = Counter(lvl for _, lvl in rated)
-        b1_share = counts.get("B1", 0) / len(rated)
-        above = [(e, lvl) for e, lvl in rated if lvl not in AT_MOST_B1]
+        band_share = counts.get(level, 0) / len(rated)
+        above = [(e, lvl) for e, lvl in rated if lvl not in at_most]
         above_share = len(above) / len(rated)
         print(f"  słówka docelowe: n={len(rated)} {dict(counts)}")
-        print(f"  pasmo B1: {b1_share:.0%} (min {THRESHOLDS['b1_band_min']:.0%}) | ponad B1: {above_share:.0%} (max {THRESHOLDS['above_b1_max']:.0%})")
+        print(f"  pasmo {level}: {band_share:.0%} (min {THRESHOLDS['band_min']:.0%}) | ponad {level}: {above_share:.0%} (max {THRESHOLDS['above_max']:.0%})")
         if above:
-            print("  ponad B1: " + ", ".join(f"{e}={lvl}" for e, lvl in above))
-        ok &= b1_share >= THRESHOLDS["b1_band_min"] and above_share <= THRESHOLDS["above_b1_max"]
+            print(f"  ponad {level}: " + ", ".join(f"{e}={lvl}" for e, lvl in above))
+        ok &= band_share >= THRESHOLDS["band_min"] and above_share <= THRESHOLDS["above_max"]
     else:
         print("  brak tabeli Słownictwo")
         ok = False
@@ -154,13 +171,13 @@ def check(path: Path, levels: dict[str, str]) -> bool:
     sentences = english_sentences(student_text(text), levels)
     tokens = [w for s in sentences for w in s]
     if tokens:
-        known = [w for w in tokens if (level_of(w, levels) or "C2") in AT_MOST_B1]
+        known = [w for w in tokens if (level_of(w, levels) or "C2") in at_most]
         coverage = len(known) / len(tokens)
         mean_len = len(tokens) / len(sentences)
-        hard = Counter(w for w in tokens if (level_of(w, levels) or ">B2?") not in AT_MOST_B1)
-        print(f"  tekst dla ucznia: {len(sentences)} zdań, {len(tokens)} tokenów, pokrycie ≤B1 {coverage:.1%} (min {THRESHOLDS['coverage_min']:.0%}), śr. zdanie {mean_len:.1f} słów (max {THRESHOLDS['sentence_max']:.0f})")
-        print("  najczęstsze > B1 / nieznane: " + ", ".join(f"{w}×{n}" for w, n in hard.most_common(12)))
-        ok &= coverage >= THRESHOLDS["coverage_min"] and mean_len <= THRESHOLDS["sentence_max"]
+        hard = Counter(w for w in tokens if (level_of(w, levels) or ">B2?") not in at_most)
+        print(f"  tekst dla ucznia: {len(sentences)} zdań, {len(tokens)} tokenów, pokrycie ≤{level} {coverage:.1%} (min {THRESHOLDS['coverage_min']:.0%}), śr. zdanie {mean_len:.1f} słów (max {SENTENCE_MAX[level]:.0f})")
+        print("  najczęstsze > " + level + " / nieznane: " + ", ".join(f"{w}×{n}" for w, n in hard.most_common(12)))
+        ok &= coverage >= THRESHOLDS["coverage_min"] and mean_len <= SENTENCE_MAX[level]
     else:
         print("  brak angielskiego tekstu dla ucznia w sekcjach 4-6")
         ok = False
@@ -169,12 +186,13 @@ def check(path: Path, levels: dict[str, str]) -> bool:
     return ok
 
 
-def main() -> int:
-    if len(sys.argv) < 2:
-        print(__doc__)
-        return 2
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Lexical CEFR check for generated lesson plans.")
+    parser.add_argument("plans", nargs="+", type=Path, help="lesson plan markdown files")
+    parser.add_argument("--level", choices=LEVELS, default="B1", help="student level (default: B1)")
+    args = parser.parse_args(argv)
     levels = load_levels()
-    results = [check(Path(p), levels) for p in sys.argv[1:]]
+    results = [check(p, levels, args.level) for p in args.plans]
     print(f"\n{sum(results)}/{len(results)} PASS")
     return 0 if all(results) else 1
 

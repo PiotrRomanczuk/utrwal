@@ -18,6 +18,7 @@ jobs:
       - run: npm run lint
       - run: npm run typecheck
       - run: npm run test
+      - run: python3 -m unittest discover -s scripts/tests
       - run: npm run build
         env:
           # Only to let the build run; nothing connects to it.
